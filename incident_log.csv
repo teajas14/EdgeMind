@@ -1,0 +1,2 @@
+timestamp,user_query,incident_id,machine,root_cause,resolution,downtime,severity,ai_answer
+2026-06-21 22:26:37,Why is the industrial pump overheating?,INC-003,Industrial Pump,Cooling fan blockage.,Cleaned cooling vents. Replaced damaged fan blades.,1 Hour,Low,"According to Incident ID: INC-003, the root cause of the industrial pump overheating is a ""Cooling fan blockage."""

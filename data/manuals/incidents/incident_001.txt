@@ -1,0 +1,20 @@
+Incident ID: INC-001
+
+Machine: Hydraulic Press
+
+Issue:
+Hydraulic pressure dropped below operational threshold.
+
+Symptoms:
+Slow response time.
+Inconsistent pressing force.
+
+Root Cause:
+Valve wear caused pressure leakage.
+
+Resolution:
+Replaced worn valve assembly.
+Recalibrated hydraulic pressure system.
+
+Downtime:
+2 Hours

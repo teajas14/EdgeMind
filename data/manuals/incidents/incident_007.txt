@@ -1,0 +1,22 @@
+Incident ID: INC-007
+
+Machine: Hydraulic Press
+
+Issue:
+Hydraulic oil leakage observed near cylinder assembly.
+
+Symptoms:
+Oil puddle below press base.
+Pressure instability during pressing.
+Visible leak marks on hose connection.
+
+Root Cause:
+Damaged hydraulic seal caused oil leakage.
+
+Resolution:
+Replaced hydraulic cylinder seal.
+Refilled hydraulic oil to required level.
+Tested pressure stability after maintenance.
+
+Downtime:
+4 Hours

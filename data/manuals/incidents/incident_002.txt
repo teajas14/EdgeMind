@@ -1,0 +1,20 @@
+Incident ID: INC-002
+
+Machine: Conveyor Motor
+
+Issue:
+Abnormal vibration detected.
+
+Symptoms:
+Excessive noise.
+Motor housing vibration.
+
+Root Cause:
+Bearing failure.
+
+Resolution:
+Replaced bearing assembly.
+Performed alignment check.
+
+Downtime:
+4 Hours

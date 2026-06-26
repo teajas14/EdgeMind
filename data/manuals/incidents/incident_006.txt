@@ -1,0 +1,22 @@
+Incident ID: INC-006
+
+Machine: Conveyor Belt System
+
+Issue:
+Unexpected conveyor stoppage during material transfer.
+
+Symptoms:
+Belt stopped suddenly.
+Control panel showed overload warning.
+Material accumulated at input section.
+
+Root Cause:
+Drive pulley jam due to lodged debris.
+
+Resolution:
+Removed debris from pulley assembly.
+Inspected pulley bearings.
+Reset overload protection and restarted system.
+
+Downtime:
+1 Hour

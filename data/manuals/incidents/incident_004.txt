@@ -1,0 +1,22 @@
+Incident ID: INC-004
+
+Machine: Conveyor Belt System
+
+Issue:
+Conveyor belt drifted to one side during operation.
+
+Symptoms:
+Belt edge rubbing against frame.
+Uneven material movement.
+Intermittent belt jerks.
+
+Root Cause:
+Roller misalignment caused belt tracking deviation.
+
+Resolution:
+Realigned conveyor rollers.
+Adjusted belt tension.
+Performed trial run to verify smooth movement.
+
+Downtime:
+2 Hours

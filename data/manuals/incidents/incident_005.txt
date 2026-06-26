@@ -1,0 +1,22 @@
+Incident ID: INC-005
+
+Machine: Conveyor Motor
+
+Issue:
+Motor overheating during extended operation.
+
+Symptoms:
+Motor casing became unusually hot.
+Burning smell near motor housing.
+Reduced conveyor speed.
+
+Root Cause:
+Dust accumulation blocked ventilation openings.
+
+Resolution:
+Cleaned motor cooling vents.
+Inspected internal fan for damage.
+Resumed operation after temperature normalized.
+
+Downtime:
+3 Hours

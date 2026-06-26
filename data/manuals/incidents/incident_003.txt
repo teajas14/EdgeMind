@@ -1,0 +1,20 @@
+Incident ID: INC-003
+
+Machine: Industrial Pump
+
+Issue:
+Pump overheating.
+
+Symptoms:
+Temperature exceeded 90°C.
+Reduced flow rate.
+
+Root Cause:
+Cooling fan blockage.
+
+Resolution:
+Cleaned cooling vents.
+Replaced damaged fan blades.
+
+Downtime:
+1 Hour

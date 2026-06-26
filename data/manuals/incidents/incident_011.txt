@@ -1,0 +1,22 @@
+Incident ID: INC-011
+
+Machine: Industrial Pump
+
+Issue:
+Pump discharge pressure dropped significantly.
+
+Symptoms:
+Low outlet pressure reading.
+Reduced liquid delivery rate.
+Intermittent air bubbles in output stream.
+
+Root Cause:
+Air ingress through loose suction pipe connection.
+
+Resolution:
+Tightened suction line fittings.
+Inspected and sealed connection points.
+Primed pump before resuming operation.
+
+Downtime:
+2 Hours

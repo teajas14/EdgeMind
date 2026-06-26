@@ -1,0 +1,22 @@
+Incident ID: INC-009
+
+Machine: Hydraulic Press
+
+Issue:
+Press failed to maintain full compression force.
+
+Symptoms:
+Incomplete pressing output.
+Pressure gauge fluctuations.
+Occasional sudden drop in ram force.
+
+Root Cause:
+Hydraulic pump wear reduced output pressure.
+
+Resolution:
+Replaced worn hydraulic pump components.
+Recalibrated pressure settings.
+Validated full-force operation with test cycles.
+
+Downtime:
+5 Hours

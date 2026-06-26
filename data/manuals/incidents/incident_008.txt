@@ -1,0 +1,22 @@
+Incident ID: INC-008
+
+Machine: Hydraulic Press
+
+Issue:
+Delayed press actuation after start command.
+
+Symptoms:
+Noticeable lag before ram movement.
+Inconsistent response to repeated commands.
+Reduced production cycle efficiency.
+
+Root Cause:
+Solenoid valve response degraded due to contamination buildup.
+
+Resolution:
+Removed and cleaned solenoid valve assembly.
+Flushed hydraulic line.
+Recalibrated actuation timing.
+
+Downtime:
+2 Hours

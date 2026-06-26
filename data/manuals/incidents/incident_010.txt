@@ -1,0 +1,22 @@
+Incident ID: INC-010
+
+Machine: Industrial Pump
+
+Issue:
+Pump produced loud rattling noise during operation.
+
+Symptoms:
+Unusual vibration from pump housing.
+Reduced flow consistency.
+Noise increased with higher load.
+
+Root Cause:
+Cavitation caused by insufficient inlet pressure.
+
+Resolution:
+Checked suction line for blockage.
+Restored proper inlet flow conditions.
+Verified stable pump performance after restart.
+
+Downtime:
+3 Hours

@@ -1,0 +1,22 @@
+Incident ID: INC-012
+
+Machine: Cooling Fan Unit
+
+Issue:
+Cooling efficiency reduced in production area.
+
+Symptoms:
+Ambient temperature increased.
+Weak airflow from cooling vents.
+Dust accumulation near fan housing.
+
+Root Cause:
+Air filter blockage restricted airflow.
+
+Resolution:
+Removed and cleaned air filters.
+Inspected fan blades for obstruction.
+Restored normal airflow after maintenance.
+
+Downtime:
+1 Hour
